@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="Selamat Ulang Tahun, Ibu! ✨">
+    <meta property="og:description" content="Hadiah digital yang dibuat dengan sepenuh hati.">
+    <meta property="og:image" content="preview-thumbnail.jpg">
+    <title>Untuk Ibu | 15 April</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="audio-player">
+        <button onclick="toggleMusic()" id="playBtn">♫ Putar Lagu Spesial</button>
+        <audio id="mySong" loop src="song.mp3"></audio>
+    </div>
+
+    <main class="wrapper">
+        <header class="hero-section">
+            <div class="polaroid main-photo">
+                <img src="3 (7).jpeg" alt="Ibu">
+                <p class="caption">Our Favorite Mom</p>
+            </div>
+            <div class="hero-text">
+                <h1 class="heading-font">Happy Birthday, Mom!</h1>
+                <p class="date">15 . 04 . 2026</p>
+            </div>
+        </header>
+
+        <section class="virtual-toast">
+            <div class="toast-box">
+                <h2 class="heading-font">Let's Cheer Up!</h2>
+                <p>Klik tombol "CHEERS!" untuk merayakan momen ini!</p>
+                <button id="toastBtn" onclick="fireConfetti()">
+                    <span class="toast-icon">🥂</span>
+                    CHEERS!
+                </button>
+            </div>
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+        <section class="treasure-section">
+            <h2 class="heading-font">Sentuh untuk Membuka Pesan</h2>
+            <div class="icon-grid">
+                <div class="treasure-item" onclick="openTreasure('heart')">
+                    <img src="3 (19).jpeg" alt="Kasih Sayang">
+                    <span>Sentuh Aku</span>
+                </div>
+                <div class="treasure-item" onclick="openTreasure('coffee')">
+                    <img src="1 (1).jpg" alt="Rutinitas">
+                    <span>Sentuh Aku</span>
+                </div>
+                <div class="treasure-item" onclick="openTreasure('home')">
+                    <img src="1 (17).jpg" alt="Rumah">
+                    <span>Sentuh Aku</span>
+                </div>
+            </div>
+        </section>
+
+        <div id="treasureModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeTreasure()">&times;</span>
+                <h3 id="treasureTitle" class="heading-font"></h3>
+                <p id="treasureText"></p>
+            </div>
+        </div>
+
+        <section class="video-container">
+            <div class="video-frame">
+                <video controls poster="love2.jpeg" id="birthdayVideo">
+                    <source src="3 (4).mp4" type="video/mp4">
+                    Browser kamu tidak mendukung pemutaran video ini.
+                </video>
+            </div>
+            <p class="heading-font video-caption">Pesan spesial untuk Ibu...</p>
+        </section>
+
+        <section class="album-container">
+            <h2 class="heading-font text-center">Momen Bersama Ibu</h2>
+            <div class="swipe-hint">← Geser untuk melihat lainnya →</div>
+            
+            <div class="album-slider">
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="SEBELUMKULIAH.png" alt="Kenangan 1">
+                        <p class="caption">Hari Pertama di Yogyakarta (sebelum kuliah) </p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="RUMAHBUDE.png" alt="Kenangan 2">
+                        <p class="caption">Di Rumah Bude</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="UTY1.png" alt="Kenangan 3">
+                        <p class="caption">Hari Pertama ke UTY</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (39).jpeg" alt="Kenangan 4">
+                        <p class="caption">Di Bandara Soekarno-Hatta</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (32).jpeg" alt="Kenangan 5">
+                        <p class="caption">Waduh kek Mafia</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (40).jpeg" alt="Kenangan 6">
+                        <p class="caption">HIHIHIHIHI~</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (26).jpeg" alt="Kenangan 7">
+                        <p class="caption">OTW ke Yogyakarta pake kereta</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (31).jpeg" alt="Kenangan 8">
+                        <p class="caption">ASEKKK</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (24).jpeg" alt="Kenangan 9">
+                        <p class="caption">Jalan-jalan ke JCM</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (25).jpeg" alt="Kenangan 10">
+                        <p class="caption">Makan Es Duren</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (23).jpeg" alt="Kenangan 11">
+                        <p class="caption">Sampai di Bali!</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="MAKAN.png" alt="Kenangan 12">
+                        <p class="caption">Ditraktir Mami!</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (9).jpeg" alt="Kenangan 13">
+                        <p class="caption">Ditraktir Mami 2!</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (12).jpeg" alt="Kenangan 14">
+                        <p class="caption">YIPPIIII!</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (13).jpeg" alt="Kenangan 15">
+                        <p class="caption">CAKEPNYAA!</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (14).jpeg" alt="Kenangan 16">
+                        <p class="caption">SENYUMMM!</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (15).jpeg" alt="Kenangan 17">
+                        <p class="caption">DUA-DUANYA CAKEPP!!</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <img src="3 (5).jpeg" alt="Kenangan 18">
+                        <p class="caption">Sebelum Balik ke Yogyakarta lagi~</p>
+                    </div>
+                </div>
+                <div class="album-item">
+                    <div class="polaroid">
+                        <div class="video-frame">
+                            <video controls poster="3 (3).jpeg">
+                                <source src="3 (1).mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="story-grid">
+            <div class="card poem-card">
+                <h2 class="heading-font">Sebuah Puisi untuk Ibu</h2>
+                <p class="poem-text">
+                    Di setiap sudut hari yang sepi,<br>
+                    Ibu temukan kata yang tak sanggup ku beri.<br>
+                    Tangan yang mendekap, cahaya yang terang,<br>
+                    Rumahku, hatiku, cahayaku yang tak kunjung padam.
+                </p>
+            </div>
+
+            <div class="card illustration-card">
+                <img src="3 (21).jpeg" alt="Gambar tangan" class="art-piece">
+                <!-- <p class="art-note">Digambar khusus untuk Ibu.</p> -->
+            </div>
+        </section>
+
+        <!-- <section class="sticker-download">
+            <div class="sticker-card">
+                <h2 class="heading-font">Kenang-kenangan Digital</h2>
+                <p>Aku menggambar ini khusus untuk kita gunakan di chat! Tekan tombol di bawah untuk menyimpannya ke HP ya.</p>
+                
+                <div class="sticker-display">
+                    <div class="sticker-preview">
+                        <img src="sticker1.png" alt="Stiker 1">
+                        <a href="sticker1.png" download="Stiker_Ibu_1.png" class="btn-download">Simpan Stiker 1</a>
+                    </div>
+                    <div class="sticker-preview">
+                        <img src="sticker2.png" alt="Stiker 2">
+                        <a href="sticker2.png" download="Stiker_Ibu_2.png" class="btn-download">Simpan Stiker 2</a>
+                    </div>
+                </div>
+                
+                <p class="sticker-tip">Tips: Setelah disimpan, Ibu bisa memasukkannya ke WhatsApp pakai aplikasi 'Sticker Maker'!</p>
+            </div>
+        </section> -->
+
+        <section class="letter-section">
+            <div class="letter-paper">
+                <h2 class="heading-font">Mami Tersayang,</h2>
+                <p>
+                    Halo Mamiii! Selamat ulang tahunnnn! Semoga panjnag umurnya yaa, sehat selalu, dan selalu bahagia! Jangan sering capek-capek yaa, Mami. 
+                    Maaf cuman bisa buat ini ahhaahahaha, tapi semoga Mami suka yaa! 
+
+                </p>
+                <p class="heading-font" style="text-align:right; font-size: 1.5rem;">Sayang Mami, <br> Janet</p>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <p>Dibuat dengan ❤️ dan Kode</p>
+        </footer>
+    </main>
+
+    <script>
+        // Fungsi audio, confetti, dan treasure tetap sama logikanya
+        function toggleMusic() {
+            const audio = document.getElementById('mySong');
+            const btn = document.getElementById('playBtn');
+            if (audio.paused) {
+                audio.play();
+                btn.innerHTML = "|| Berhenti";
+            } else {
+                audio.pause();
+                btn.innerHTML = "♫ Putar Lagu Spesial";
+            }
+        }
+
+        function fireConfetti() {
+            confetti({
+                particleCount: 150,
+                spread: 70,
+                origin: { y: 0.6 },
+                colors: ['#E89B93', '#FFD700', '#FFFFFF']
+            });
+
+            var duration = 3 * 1000;
+            var end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 2,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: ['#E89B93', '#FFD700']
+                });
+                confetti({
+                    particleCount: 2,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: ['#E89B93', '#FFD700']
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        }
+
+        // Logic modal kenangan (Contoh isi Bahasa Indonesia)
+        const memories = {
+            heart: {
+                title: "Si Wonder Woman",
+                text: "Si Wonder Woman yang selalu ngutamain anak-anaknya dulu! Kadang kesel juga sih... Kapan ngutamain diri sendiri? Berharap Mami bisa utamain dan bahagian diri Mami dulu dibandingkan oranglain. Tapi terima kasih karena pengorbananmu selama ini, selalu bekerja keras untuk menghidupi Janet dan mendukung Janet, terutama selama kuliah ini. Janet tahu semuanya gak mudah, tapi Mami gak pernah ngeluh! Terimakasih atas semua kiriman doa Mami selama ini."
+            },
+            coffee: {
+                title: "Si Pekerja Keras",
+                text: "Si pekerja keras yang gak pernah mau libur! Kadang khawatir juga karena walau sakit kadang tetep jualan. Cuman Mami bilang Mami seneng jualan, berharap ini bener yaa~~ Janet selalu kagum sama kerja keras Mami. Dari pagi sampek mau malam selalu sibuk dengan jualan Mami, tapi Mami gak pernah ngeluh dengan keadaan. Janet belajar banyak dari ketekunan dan dedikasi Mami, dan Janet berharap bisa menjadi sekuat dan sebersemangat Mami suatu hari nanti. Love you, Mami!"
+            },
+            home: {
+                title: "Si Ibu Sejati",
+                text: "Si ibu sejati yang sering ngomel! AHAHAHAHA! Ya walaupun kadang telinga Janet sakit yaa, kalau dipikir-pikir lagi bener juga sih kadang. Dulu pas kecil selalu mikir kenapa Mami marah-marah terus, eh ternyata pas diinget-inget saya bandel juga dulu ahahhahahahah! Ya akhirnya tau jadi Ibu gak semudah itu. Terimakasih sudah melahirkan dan membesarkan Janet terlepas dengan segala sesuatu yang terjadi. Janet gak bisa disini tanpa Mami, dan Janet sangat bersyukur punya Mami sebagai ibu. Janet berharap bisa membuat Mami bangga dengan semua yang Janet capai, dan Janet akan selalu berusaha menjadi anak yang baik untuk Mami."
+            }
+        };
+
+        function openTreasure(key) {
+            document.getElementById('treasureModal').style.display = "block";
+            document.getElementById('treasureTitle').innerText = memories[key].title;
+            document.getElementById('treasureText').innerText = memories[key].text;
+        }
+
+        function closeTreasure() {
+            document.getElementById('treasureModal').style.display = "none";
+        }
+    </script>
+</body>
+</html>
